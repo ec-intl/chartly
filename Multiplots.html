@@ -85,10 +85,10 @@ display the final figure once all plots have been added.</p>
 
 <span class="c1"># define main figure labels</span>
 <span class="n">args</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Overlay Example&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;X&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;share_axes&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Overlay Example"</span><span class="p">,</span>
+    <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"X"</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span>
+    <span class="s2">"share_axes"</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="n">multi</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
@@ -97,8 +97,8 @@ display the final figure once all plots have been added.</p>
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
 
 <span class="c1"># Add a subplot and overlay a second plot</span>
-<span class="n">multi</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="s2">&quot;histogram&quot;</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
-<span class="n">multi</span><span class="o">.</span><span class="n">add_overlay</span><span class="p">(</span><span class="s2">&quot;density&quot;</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+<span class="n">multi</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="s2">"histogram"</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+<span class="n">multi</span><span class="o">.</span><span class="n">add_overlay</span><span class="p">(</span><span class="s2">"density"</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
 
 <span class="n">multi</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
 </pre></div>
@@ -116,10 +116,10 @@ subplots have been added.</p>
 
 <span class="c1"># define main figure labels</span>
 <span class="n">args</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Subplots Example&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;X&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;share_axes&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Subplots Example"</span><span class="p">,</span>
+    <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"X"</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span>
+    <span class="s2">"share_axes"</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="n">multi</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
@@ -129,19 +129,19 @@ subplots have been added.</p>
 
 <span class="c1"># Define plots</span>
 <span class="n">plots</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s2">&quot;histogram&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;density&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;probability_plot&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;line_plot&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;normal_cdf&quot;</span><span class="p">,</span>
+    <span class="s2">"histogram"</span><span class="p">,</span>
+    <span class="s2">"density"</span><span class="p">,</span>
+    <span class="s2">"probability_plot"</span><span class="p">,</span>
+    <span class="s2">"line_plot"</span><span class="p">,</span>
+    <span class="s2">"normal_cdf"</span><span class="p">,</span>
 <span class="p">]</span>
 
 <span class="n">axes_labels_list</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">{</span><span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;histogram&quot;</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;density&quot;</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;prob_plot&quot;</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;gen_plot&quot;</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;norm_cdf&quot;</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"title"</span><span class="p">:</span> <span class="s2">"histogram"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"title"</span><span class="p">:</span> <span class="s2">"density"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"title"</span><span class="p">:</span> <span class="s2">"prob_plot"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"title"</span><span class="p">:</span> <span class="s2">"gen_plot"</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">"title"</span><span class="p">:</span> <span class="s2">"norm_cdf"</span><span class="p">},</span>
 <span class="p">]</span>
 
 <span class="c1"># Add all subplots in one call</span>

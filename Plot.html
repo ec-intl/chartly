@@ -86,19 +86,19 @@
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">300</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="s2">&quot;linestyle&quot;</span><span class="p">:</span> <span class="s2">&quot;--&quot;</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"red"</span><span class="p">,</span> <span class="s2">"linestyle"</span><span class="p">:</span> <span class="s2">"--"</span><span class="p">}</span>
 
 <span class="c1"># label the plot</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span> <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Generic Plot Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span> <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Generic Plot Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># Set the arguments for the plot</span>
 <span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;line_plot&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span>
-    <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">,</span>
+    <span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"line_plot"</span><span class="p">,</span>
+    <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span>
+    <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
@@ -119,19 +119,19 @@
 
 <span class="c1"># define plot labels</span>
 <span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;X&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Generic Plot Example with X &amp; Y&quot;</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span>
+    <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"X"</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Generic Plot Example with X &amp; Y"</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;mediumpurple&quot;</span><span class="p">,</span> <span class="s2">&quot;linestyle&quot;</span><span class="p">:</span> <span class="s2">&quot;--&quot;</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"mediumpurple"</span><span class="p">,</span> <span class="s2">"linestyle"</span><span class="p">:</span> <span class="s2">"--"</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;line_plot&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">],</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"line_plot"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">],</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -149,19 +149,19 @@
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;navy&quot;</span><span class="p">,</span> <span class="s2">&quot;linestyle&quot;</span><span class="p">:</span> <span class="s2">&quot;--&quot;</span><span class="p">,</span> <span class="s2">&quot;marker&quot;</span><span class="p">:</span> <span class="s2">&quot;*&quot;</span><span class="p">,</span> <span class="s2">&quot;markercolor&quot;</span><span class="p">:</span> <span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="s2">&quot;markersize&quot;</span><span class="p">:</span> <span class="mi">15</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"navy"</span><span class="p">,</span> <span class="s2">"linestyle"</span><span class="p">:</span> <span class="s2">"--"</span><span class="p">,</span> <span class="s2">"marker"</span><span class="p">:</span> <span class="s2">"*"</span><span class="p">,</span> <span class="s2">"markercolor"</span><span class="p">:</span> <span class="s2">"red"</span><span class="p">,</span> <span class="s2">"markersize"</span><span class="p">:</span> <span class="mi">15</span><span class="p">}</span>
 
 <span class="c1"># label the plot</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span> <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Line Plot with Markers Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span> <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Line Plot with Markers Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># set the arguments</span>
 <span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;line_plot&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span>
-    <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">,</span>
+    <span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"line_plot"</span><span class="p">,</span>
+    <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span>
+    <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -190,19 +190,19 @@
 
 <span class="c1"># label the plot</span>
 <span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;X&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Scatter Plot Example&quot;</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span>
+    <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"X"</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Scatter Plot Example"</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;blue&quot;</span><span class="p">,</span> <span class="s2">&quot;marker&quot;</span><span class="p">:</span> <span class="s2">&quot;o&quot;</span><span class="p">,</span> <span class="s2">&quot;size&quot;</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span> <span class="s2">&quot;alpha&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;data&quot;</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"blue"</span><span class="p">,</span> <span class="s2">"marker"</span><span class="p">:</span> <span class="s2">"o"</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span> <span class="s2">"alpha"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">:</span> <span class="s2">"data"</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;scatter&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">],</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"scatter"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">],</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -229,18 +229,18 @@
 
 <span class="c1"># label the plot</span>
 <span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Frequency&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Value&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Histogram Plot Example&quot;</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Frequency"</span><span class="p">,</span>
+    <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"Value"</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Histogram Plot Example"</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;salmon&quot;</span><span class="p">,</span> <span class="s2">&quot;num_bins&quot;</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"salmon"</span><span class="p">,</span> <span class="s2">"num_bins"</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;histogram&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"histogram"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -275,19 +275,19 @@
 
  <span class="c1"># label the plot</span>
  <span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span>
-     <span class="s2">&quot;super_xlabel&quot;</span><span class="p">:</span> <span class="s2">&quot;X&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Y&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Contour Plot Example&quot;</span><span class="p">,</span>
+     <span class="s2">"super_xlabel"</span><span class="p">:</span> <span class="s2">"X"</span><span class="p">,</span>
+     <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Y"</span><span class="p">,</span>
+     <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Contour Plot Example"</span><span class="p">,</span>
 <span class="p">}</span>
 
  <span class="c1"># Create a charts instance</span>
  <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
  <span class="c1"># customize the plot</span>
- <span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;colormap&quot;</span><span class="p">:</span> <span class="s2">&quot;magma&quot;</span><span class="p">,</span> <span class="s2">&quot;fontsize&quot;</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s2">&quot;filled?&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
+ <span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"colormap"</span><span class="p">:</span> <span class="s2">"magma"</span><span class="p">,</span> <span class="s2">"fontsize"</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s2">"filled?"</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
 
  <span class="c1"># set the arguments</span>
- <span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;contour&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="p">[</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">Z</span><span class="p">],</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+ <span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"contour"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="p">[</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">Z</span><span class="p">],</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
  <span class="c1"># Create a subplot and plot the data</span>
  <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -311,16 +311,16 @@
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">150</span><span class="p">)</span>
 
 <span class="c1"># label the plot</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Normal Probability Plot Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Normal Probability Plot Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;firebrick&quot;</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"color"</span><span class="p">:</span> <span class="s2">"firebrick"</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;probability_plot&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"probability_plot"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
@@ -345,16 +345,16 @@
 
 <span class="c1"># label the main figure</span>
 <span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Cumulative Distribution Function Plot Example&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;super_ylabel&quot;</span><span class="p">:</span> <span class="s2">&quot;Probability&quot;</span><span class="p">,</span>
+    <span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Cumulative Distribution Function Plot Example"</span><span class="p">,</span>
+    <span class="s2">"super_ylabel"</span><span class="p">:</span> <span class="s2">"Probability"</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># Create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># customize the plot</span>
-<span class="n">axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;linelabel&quot;</span><span class="p">:</span> <span class="s2">&quot;CDF&quot;</span><span class="p">}</span>
-<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span><span class="s2">&quot;cdf&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">&quot;axes_labels&quot;</span><span class="p">:</span> <span class="n">axes_labels</span><span class="p">}</span>
+<span class="n">axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"linelabel"</span><span class="p">:</span> <span class="s2">"CDF"</span><span class="p">}</span>
+<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span><span class="s2">"cdf"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">"axes_labels"</span><span class="p">:</span> <span class="n">axes_labels</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
@@ -378,13 +378,13 @@
 <span class="n">data</span> <span class="o">=</span> <span class="p">[</span><span class="n">dataset_one</span><span class="p">,</span> <span class="n">dataset_two</span><span class="p">,</span> <span class="n">dataset_three</span><span class="p">]</span>
 
 <span class="c1"># label the main figure</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Normal Cumulative Distribution Function Plot Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Normal Cumulative Distribution Function Plot Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;normal_cdf&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">}</span>
+<span class="n">args</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"normal_cdf"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">}</span>
 
 <span class="c1"># Create a subplot and plot the data</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
@@ -409,16 +409,16 @@
 <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">exponential</span><span class="p">(</span><span class="n">scale</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">500</span><span class="p">)</span>
 
 <span class="c1"># label the plot</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;Density Plot Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"Density Plot Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># define the customs</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;fill&quot;</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;mediumvioletred&quot;</span><span class="p">,</span> <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;density&quot;</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"fill"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">"color"</span><span class="p">:</span> <span class="s2">"mediumvioletred"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">:</span> <span class="s2">"density"</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;density&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"density"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create the subplot and plot density plot</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
@@ -446,16 +446,16 @@
 <span class="n">data</span> <span class="o">=</span> <span class="p">[</span><span class="n">dataset_one</span><span class="p">,</span> <span class="n">dataset_two</span><span class="p">,</span> <span class="n">dataset_three</span><span class="p">]</span>
 
 <span class="c1"># label the main figure</span>
-<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;super_title&quot;</span><span class="p">:</span> <span class="s2">&quot;BoxPlot Example&quot;</span><span class="p">}</span>
+<span class="n">super_axes_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"super_title"</span><span class="p">:</span> <span class="s2">"BoxPlot Example"</span><span class="p">}</span>
 
 <span class="c1"># create a chart instance</span>
 <span class="n">plot</span> <span class="o">=</span> <span class="n">chartly</span><span class="o">.</span><span class="n">Chart</span><span class="p">(</span><span class="n">super_axes_labels</span><span class="p">)</span>
 
 <span class="c1"># define the customs</span>
-<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;showfliers&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">}</span>
+<span class="n">customs</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"showfliers"</span><span class="p">:</span> <span class="kc">False</span><span class="p">}</span>
 
 <span class="c1"># set the arguments</span>
-<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;plot&quot;</span><span class="p">:</span> <span class="s2">&quot;boxplot&quot;</span><span class="p">,</span> <span class="s2">&quot;data&quot;</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">&quot;customs&quot;</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
+<span class="n">plot_payload</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"plot"</span><span class="p">:</span> <span class="s2">"boxplot"</span><span class="p">,</span> <span class="s2">"data"</span><span class="p">:</span> <span class="n">data</span><span class="p">,</span> <span class="s2">"customs"</span><span class="p">:</span> <span class="n">customs</span><span class="p">}</span>
 
 <span class="c1"># Create new subplot and plot the boxplot</span>
 <span class="n">plot</span><span class="o">.</span><span class="n">new_subplot</span><span class="p">(</span><span class="n">plot_payload</span><span class="p">)</span>
