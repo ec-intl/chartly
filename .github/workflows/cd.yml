@@ -8,7 +8,7 @@
     checks: write
   concurrency:
     group: production
-    cancel-in-progress: true
+    cancel-in-progress: false
   on:
     push:
       branches: [main]
@@ -20,6 +20,8 @@
       steps:
         - name: Check out the code
           uses: actions/checkout@v7
+          with:
+            fetch-depth: 0
 
         - name: Set up Python
           uses: actions/setup-python@v7
@@ -40,6 +42,10 @@
         - name: Build the package
           run: python -m build
 
+        - name: Verify unpublished release candidate
+          if: ${{ vars.DEPLOY_TO_PYPI == 'yes' }}
+          run: bash scripts/check-release-candidate.sh "$GITHUB_SHA" --unpublished
+
         - name: Upload to PyPI
           if: ${{ vars.DEPLOY_TO_PYPI == 'yes' }}
           env:
@@ -49,9 +55,33 @@
         - name: Done
           run: echo "🎉 Deployment complete!"
 
+    publication:
+      if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
+      needs: deployment
+      runs-on: ubuntu-latest
+      environment: release-branches
+      permissions:
+        contents: read
+      steps:
+        - name: Create release branch token
+          id: release-app
+          uses: actions/create-github-app-token@v3
+          with:
+            client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+            private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+            owner: ${{ github.repository_owner }}
+            repositories: ${{ github.event.repository.name }}
+            permission-contents: write
+        - uses: actions/checkout@v7
+          with:
+            fetch-depth: 0
+            token: ${{ steps.release-app.outputs.token }}
+        - name: Publish distribution branches and synchronize staging
+          run: bash scripts/sync-release-branches.sh "$GITHUB_SHA"
+
     release-tasks:
       if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[skip ci]') }}
-      needs: deployment
+      needs: publication
       runs-on: ubuntu-latest
       permissions:
         contents: write
@@ -72,13 +102,4 @@
             version=$(cat VERSION)
             [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
             tag="v$version"
-            if git show-ref --verify --quiet "refs/tags/$tag"; then
-              # Never reuse a version that points at a different commit.
-              test "$(git rev-parse "$tag^{commit}")" = "$GITHUB_SHA"
-              if gh release view "$tag" >/dev/null 2>&1; then
-                echo "Release $tag already exists at this commit."
-                exit 0
-              fi
-            fi
-            gh release create "$tag" --target "$GITHUB_SHA" \
-              --title "$tag" --generate-notes
+            bash scripts/publish-github-release.sh "$tag" "$GITHUB_SHA"

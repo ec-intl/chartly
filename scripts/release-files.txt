@@ -1,0 +1,11 @@
+LICENSE
+README.md
+VERSION
+setup.py
+MANIFEST.in
+requirements/production.txt
+chartly/__init__.py
+chartly/base.py
+chartly/chartly.py
+chartly/charts.py
+chartly/utilities.py
