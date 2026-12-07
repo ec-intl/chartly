@@ -91,6 +91,9 @@ pip install chartly
 
 ## Examples
 
+Set `axes_labels["scale"]` to `semilogx`, `semilogy`, or `loglog` to scale the target axes.
+The logarithm defaults to base 10. Omitting the mode or using `linear` leaves the current scales unchanged.
+
 The following examples demonstrate how to use Chartly for common
 visualisation tasks, from simple plots to more advanced multi-plot
 configurations.
