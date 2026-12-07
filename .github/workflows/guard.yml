@@ -25,10 +25,23 @@
         - name: Check out repository code
           uses: actions/checkout@v7
         - name: Guard the main branch
-          if: ${{ github.event_name == 'pull_request' && github.head_ref != 'staging' }}
+          env:
+            GUARD_EVENT: ${{ github.event_name }}
+            GUARD_HEAD_REF: ${{ github.head_ref }}
+            GUARD_HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+            GUARD_REPOSITORY: ${{ github.repository }}
           run: |
-            echo "🚫 The main branch is protected."
-            echo "🚫 Pull requests to main must come from staging branch."
+            set -euo pipefail
+            if [[ "$GUARD_EVENT" == 'merge_group' ]]; then
+              exit 0
+            fi
+            if [[ "$GUARD_EVENT" == 'pull_request' \
+              && "$GUARD_HEAD_REF" == 'staging' \
+              && -n "$GUARD_REPOSITORY" \
+              && "$GUARD_HEAD_REPOSITORY" == "$GUARD_REPOSITORY" ]]; then
+              exit 0
+            fi
+            echo 'Pull requests to main must come from staging in this repository.' >&2
             exit 1
         - name: Notify
           run: |
