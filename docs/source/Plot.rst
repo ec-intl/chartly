@@ -174,6 +174,12 @@ A scatter plot can be created using the `scatter` keyword. The following customi
     :height: 500px
 
 
+Box Plot
+~~~~~~~~
+
+Use ``boxplot`` with ``customs["boxlabels"]`` to label each dataset.
+The labels appear on the category axis in the order of the datasets.
+
 Histogram
 ~~~~~~~~~
 
