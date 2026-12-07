@@ -139,11 +139,13 @@ class Plot:
         self.ax.set_xlabel(self.axes_labels["xlabel"])
         self.ax.set_ylabel(self.axes_labels["ylabel"])
 
-        if self.axes_labels["scale"] in "semilogy loglog":
-            plt.yscale("log", base=self.axes_labels["base"])
+        scale = self.axes_labels["scale"]
+        base = self.axes_labels["base"]
+        if scale in ("semilogy", "loglog"):
+            self.ax.set_yscale("log", base=base)
 
-        if self.axes_labels["scale"] in "semilogx loglog":
-            plt.xscale("log", base=self.axes_labels["base"])
+        if scale in ("semilogx", "loglog"):
+            self.ax.set_xscale("log", base=base)
 
         if self.axes_labels["show_legend"]:
             self.ax.legend()
