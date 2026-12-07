@@ -89,6 +89,27 @@ Install Chartly directly from PyPI:
 pip install chartly
 ```
 
+Core plotting dependencies are installed automatically. For geographic plots,
+install the optional Basemap dependency with `pip install "chartly[maps]"`.
+
+### Empirical CDF example
+
+`cdf` plots the fraction of observations at or below each value, including
+repeated values. Supply a nonempty, one-dimensional sample of finite numbers.
+
+The [Atlanta comparison](examples/atlanta_cdf.py) selects 1979 by timestamp
+from a CSV with `date` and `DB` columns, discards missing temperatures, and
+checks that Chartly and Matplotlib produce the same empirical CDF:
+
+```bash
+python examples/atlanta_cdf.py --output figures
+```
+
+The bundled [1979 dataset](examples/data/atlanta-1979.csv) contains 8,760 hourly
+records. `DB` is dry-bulb temperature in degrees Fahrenheit. See the
+[data notes](examples/data/README.md) for provenance and extraction details.
+Pass another CSV path to use your own ISO-dated Fahrenheit observations.
+
 ## Examples
 
 Set `axes_labels["scale"]` to `semilogx`, `semilogy`, or `loglog` to scale the target axes.
