@@ -8,7 +8,7 @@
 This module contains the following classes:
 
     - :class:`LinePlot`: Class to plot a line plot.
-    - :class:`CDF`: Class to plot a CDF plot.
+    - :class:`CDF`: Class to plot a right-continuous empirical CDF.
     - :class:`Density`: Class to plot a density plot.
     - :class:`BoxPlot`: Class to plot a box plot.
     - :class:`Histogram`: Class to plot a histogram.
@@ -240,12 +240,19 @@ class CDF(Plot, CustomizePlot):
     def __call__(self):
         """Plot the CDF."""
 
-        x = np.sort(self.data)
-        y = np.cumsum(x) / np.sum(x)
+        values = np.asarray(self.data, dtype=float)
+        if values.ndim != 1 or values.size == 0:
+            raise ValueError("CDF data must be a non-empty one-dimensional sample")
+        if not np.all(np.isfinite(values)):
+            raise ValueError("CDF data must contain only finite observations")
 
-        self.ax.plot(
+        x, counts = np.unique(values, return_counts=True)
+        y = np.cumsum(counts) / values.size
+
+        self.ax.step(
             x,
             y,
+            where="post",
             linewidth=1.5,
             label=self.axes_labels["linelabel"],
             color=self.customs["color"],
