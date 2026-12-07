@@ -361,7 +361,7 @@ class BoxPlot(Plot, CustomizePlot):
             boxprops={"color": "navy"},
             whiskerprops={"color": "blue"},
             capprops={"color": "red"},
-            labels=self.customs["boxlabels"],
+            tick_labels=self.customs["boxlabels"],
             showfliers=self.customs["showfliers"],
         )
         self.axes_labels["show_legend"] = False
