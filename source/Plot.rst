@@ -1,6 +1,11 @@
 Single Plot Charts with Chartly Examples
 ========================================
 
+Use ``axes_labels["scale"]`` to apply ``semilogx``, ``semilogy``, or ``loglog``
+on the target subplot. The logarithm defaults to base 10; override it with
+``axes_labels["base"]``. Omitting the mode or using ``linear`` preserves the
+subplot's existing scales.
+
 Line Plot
 ~~~~~~~~~~~~
 

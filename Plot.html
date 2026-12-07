@@ -67,6 +67,10 @@
             
   <section id="single-plot-charts-with-chartly-examples">
 <h1>Single Plot Charts with Chartly Examples<a class="headerlink" href="#single-plot-charts-with-chartly-examples" title="Link to this heading">¶</a></h1>
+<p>Use <code class="docutils literal notranslate"><span class="pre">axes_labels[&quot;scale&quot;]</span></code> to apply <code class="docutils literal notranslate"><span class="pre">semilogx</span></code>, <code class="docutils literal notranslate"><span class="pre">semilogy</span></code>, or <code class="docutils literal notranslate"><span class="pre">loglog</span></code>
+on the target subplot. The logarithm defaults to base 10; override it with
+<code class="docutils literal notranslate"><span class="pre">axes_labels[&quot;base&quot;]</span></code>. Omitting the mode or using <code class="docutils literal notranslate"><span class="pre">linear</span></code> preserves the
+subplot’s existing scales.</p>
 <section id="line-plot">
 <h2>Line Plot<a class="headerlink" href="#line-plot" title="Link to this heading">¶</a></h2>
 <p>A line plot can be created by using the <cite>line_plot</cite> keyword. Users can pass both x and y data or just y data to the line plot.</p>
