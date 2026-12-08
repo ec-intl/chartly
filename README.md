@@ -280,7 +280,7 @@ This example demonstrates how Chartly can plot contour data on a global
 map projection while keeping the user-facing interface minimal and
 readable.
 
-![Basemap Example](https://github.com/user-attachments/assets/dcd003f0-b5d6-42b6-a5e5-0386357adef6)
+![Basemap Example](https://raw.githubusercontent.com/ec-intl/chartly/011b661989e68aa632f75dae1b0226a6ae7617a9/docs/source/_static/basemap_plot_example.png)
 
 ---
 
