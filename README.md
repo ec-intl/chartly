@@ -289,3 +289,10 @@ readable.
 Full documentation is available via Sphinx:
 
 [https://ec-intl.github.io/chartly/](https://ec-intl.github.io/chartly/)
+
+## Datafiller plotting compatibility
+
+Existing Datafiller plotting code can import `Plot` and `Multiplots` from
+`chartly.datafiller_compat`. Their argument dictionaries and method names are
+preserved; plotting implementation and axis-scale regression tests now live in
+Chartly. New plotting code can use Chartly's existing chart classes directly.
