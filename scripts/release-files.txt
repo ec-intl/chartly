@@ -9,3 +9,4 @@ chartly/base.py
 chartly/chartly.py
 chartly/charts.py
 chartly/utilities.py
+chartly/datafiller_compat.py
